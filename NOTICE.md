@@ -1,8 +1,8 @@
 # Notice
 
-Generated on 2026-12-26.
+The `TEAM.md` files under `blueprints/` were generated on 2026-12-26. The examples were written for this repository on 2026-12-28.
 
-The date above is when the files were generated, not when the sources were checked. Each blueprint's page shows when its rows were last checked.
+The first date is when the files were generated, not when the sources were checked. Each blueprint's page shows when its rows were last checked.
 
 The sources of each blueprint are listed on its page on agentcv.ai:
 
